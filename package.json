@@ -14,7 +14,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "postcss": "^6.0.14",
+    "postcss": "^8.4.31",
     "postcss-selector-parser": "^3.1.1",
     "postcss-value-parser": "^3.3.0"
   },
@@ -26,7 +26,7 @@
     "css-loader": "^0.28.7",
     "cssbeautify": "^0.3.1",
     "istanbul-cobertura-badger": "^1.3.1",
-    "jest": "^21.2.1",
+    "jest": "^30.3.0",
     "mdn-browser-compat-data": "0.0.16",
     "object-path": "^0.11.4",
     "preact": "^8.2.6",
@@ -36,7 +36,7 @@
     "redux-thunk": "^2.2.0",
     "semver-compare": "^1.0.0",
     "style-loader": "^0.19.0",
-    "webpack": "^3.8.1"
+    "webpack": "^5.105.4"
   },
   "jest": {
     "collectCoverage": true,
